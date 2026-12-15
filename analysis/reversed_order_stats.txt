@@ -1,0 +1,17 @@
+eval hashes: {'e6e4c60c'}
+step 1 SciQ       FFT  dF  5.17 ± 1.33 acc 46.7 letter mass 0.28 gain 2.55
+step 1 SciQ       LoRA dF  0.40 ± 0.56 acc 51.5 letter mass 0.88 gain 2.62
+  gap 4.77 ± 1.78, paired t = 4.64, p (df=2) = 0.043
+step 2 CodeAlpaca FFT  dF  5.53 ± 1.54 acc 46.4 letter mass 0.68 gain 0.14
+step 2 CodeAlpaca LoRA dF  0.63 ± 0.71 acc 51.3 letter mass 0.96 gain 0.07
+  gap 4.90 ± 0.95, paired t = 8.90, p (df=2) = 0.012
+step 3 GSM8K      FFT  dF  9.50 ± 5.46 acc 42.4 letter mass 0.38 gain 0.26
+step 3 GSM8K      LoRA dF  1.03 ± 1.12 acc 50.9 letter mass 0.91 gain 0.23
+  gap 8.47 ± 5.77, paired t = 2.54, p (df=2) = 0.126
+per-seed McNemar LoRA vs FFT, Holm over the three steps:
+  seed 42: 4.7e-05, 0.0015, 5.1e-12
+  seed 43: 0.054, 0.019, 0.19
+  seed 44: 0.022, 0.00073, 7.5e-09
+sign test: 9/9 favour LoRA, p = 0.0039
+letter mass vs forgetting: rho = -0.73, p = 0.0008, n = 18
+learning gain vs forgetting: rho = -0.03, p = 0.9065, n = 18
